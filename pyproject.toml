@@ -16,18 +16,18 @@ async-irc = "^0.2.0"
 watchdog = "^4.0.1"
 pyyaml = "^6.0.1"
 psutil = "^6.0.0"
-pytest = "^8.3.2"
+pytest = ">=8.3.2,<10.0.0"
 inject = "^5.2.1"
 aiohttp = "^3.10.10"
 
 [tool.poetry.group.dev.dependencies]
-black = "^24.4.2"
+black = ">=24.4.2,<27.0.0"
 isort = "^5.13.2"
-pylint = "^3.2.5"
+pylint = ">=3.2.5,<5.0.0"
 mccabe = "^0.7.0"
 ipdb = "^0.13.13"
 ruff = "^0.6.3"
-pillow = "^11.0.0"
+pillow = ">=11,<14"
 
 [build-system]
 requires = ["poetry-core"]
